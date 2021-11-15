@@ -1,0 +1,18 @@
+# Welcome to the fm-react-v6 wiki!
+
+My Course Notes😁
+
+I have started learning the react.js from Frontend masters
+
+Basically, In the course Brain starts the course by writing js directly into HTML without the help of any tools such as ` Babel `, ` Webpack `, ` Parcel`, ` jsx ` and ` compile step `.
+
+- In the course Brain tries to teach without any tooling and later shows how each tool solves a complex problem
+
+- In the latest react.js people basically write with `jsx` but Brain initially, teaches the things with ` React.createElement `  
+
+- JSX code is finally compiled into a React.createElement under the hood.
+
+-  App is a react component => basic building block in react which uses functions and classes to create reusable components.
+
+- ` props ` are used to pass properties into components.
+
