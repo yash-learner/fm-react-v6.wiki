@@ -15,6 +15,8 @@ Basically, In the course Brain starts the course by writing js directly into HTM
 -  App is a react component => basic building block in react which uses functions and classes to create reusable components.
 
 - ` props ` are used to pass properties into components.
+- expressions in jsx are written inside `{}` => `{ props.name } .
+
 
 - `JSX` means JavaScript XML. It allows to write HTML in react
 - JSX transpiles the JSX code into the react elements that is what JSX does 
