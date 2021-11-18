@@ -16,3 +16,7 @@ Basically, In the course Brain starts the course by writing js directly into HTM
 
 - ` props ` are used to pass properties into components.
 
+- `JSX` means JavaScript XML. It allows to write HTML in react
+- JSX transpiles the JSX code into the react elements that is what JSX does 
+- React with JSX is easier to read and understand the code.
+
