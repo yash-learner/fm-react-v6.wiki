@@ -22,3 +22,5 @@ Basically, In the course Brain starts the course by writing js directly into HTM
 - JSX transpiles the JSX code into the react elements that is what JSX does 
 - React with JSX is easier to read and understand the code.
 
+- The expressions in jsx are written inside `{}` => ` { props.name } `.
+
