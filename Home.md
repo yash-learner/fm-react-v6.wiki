@@ -24,3 +24,24 @@ Basically, In the course Brain starts the course by writing js directly into HTM
 
 - The expressions in jsx are written inside `{}` => ` { props.name } `.
 
+
+
+>Destructuring:
+
+```js
+ const [location, setLocation] = useState("Seattle, WA");
+```
+
+>Without destructuring:
+
+```js
+const locationTuple = useState("seattle, WA");
+const location = locationTuple[0];
+const location = locationTuple[1];
+```
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
+
+
+
+
