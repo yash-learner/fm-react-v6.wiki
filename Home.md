@@ -4,6 +4,8 @@ My Course Notes😁
 
 I have started learning the react.js from Frontend masters
 
+# Intoduction
+
 Basically, In the course Brain starts the course by writing js directly into HTML without the help of any tools such as ` Babel `, ` Webpack `, ` Parcel`, ` jsx ` and ` compile step `.
 
 - In the course Brain tries to teach without any tooling and later shows how each tool solves a complex problem
@@ -22,9 +24,45 @@ Basically, In the course Brain starts the course by writing js directly into HTM
 - JSX transpiles the JSX code into the react elements that is what JSX does 
 - React with JSX is easier to read and understand the code.
 
+-------
+
+# Example code
+
+>Without JSX
+
+```js
+const Pet = (props) => {
+  return React.createElement("div", {}, [
+    React.createElement("h2", {}, props.name),
+    React.createElement("h3", {}, props.animal),
+    React.createElement("h3", {}, props.breed),
+  ]);
+};
+```
+
+>With JSX
+
+```jsx
+const Pet = (props) => {
+  return (
+    <div>
+      <h2>{props.name}</h2>
+      <h3>{props.animal}</h3>
+      <h3>{props.breed}</h3>
+    </div>
+  );
+};
+```
+
 - The expressions in jsx are written inside `{}` => ` { props.name } `.
 
+-----
 
+# Hooks
+
+>Hooks are a new addition in React 16.8. They let you use state and other React features(inside functions) without writing a class.
+
+### Example code 
 
 >Destructuring:
 
@@ -45,6 +83,8 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Dest
 **Never use hooks inside `conditionals` or `loops`**. 
 
 - Map will not change or mutate the array it creates and returns the new array.
+
+-----
 
 ```
 1.
