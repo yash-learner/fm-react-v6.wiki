@@ -42,6 +42,8 @@ const location = locationTuple[1];
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
 
+**Never use hooks inside `conditionals` or `loops`**. 
+
 
 
 
