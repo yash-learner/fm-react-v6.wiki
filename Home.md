@@ -44,6 +44,20 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Dest
 
 **Never use hooks inside `conditionals` or `loops`**. 
 
+- Map will not change or mutate the array it creates and returns the new array.
 
+```
+1.
 
+{
+ Object.mao(() => {
+   return ()
+})
+}
 
+2.
+
+{
+ Object.map(() => ())
+}
+```
